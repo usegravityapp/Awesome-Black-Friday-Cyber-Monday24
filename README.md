@@ -672,6 +672,8 @@ Total deals: 410
 
 |  | Name | Description | Discount Code & Terms |
 | -- | ---| ------ | ------ |
+| 🧠 | [AI Security - Professional Course](https://www.practical-devsecops.com/certified-ai-security-professional) | AI Security - Professional Course, hands-on training with LLM Top 10, MITRE Atlas Framework, AI attack and defend techniques, and more | 15% off ($150 USD), auto-applied at checkout<br>(Enroll Now and Study Later)<br>Deal ends: 7th December 2025 |
+| 🤖 | [Practical DevSecOps](https://www.practical-devsecops.com/black-friday/) | AI Security, DevSecOps, and AppSec hands-on training and certifications | 15% off all courses, save up to USD 500 on bundle, auto-applied at checkout<br>(Enroll Now and Study Later)<br>Deal ends: 7th December 2025 |
 |  ⭐ | [Cyberwarfare Labs](https://cyberwarfare.live/blackfriday/) | CyberWarfare Labs provides advanced training courses in Red Teaming, Cloud Security, and Blue Teaming, offering hands-on lab access to help you enhance your cybersecurity skills and stay ahead of evolving threats.| Upto **80%** off on the bundle **50%** OFF on all the individual courses|
 | 🚀 | [Securing AWS: Strategies for Lean Teams](https://courses.cloudsecurity.club/courses/Securing-AWS-Strategies-for-Lean-Teams-from-Chandrapal-Badshah-666415ee3a16ef700a69c1c5) | Practical tools, techniques and mental frameworks for securing AWS infrastructure with limited security resources | Get **51%** OFF at checkout |
 |  🔥 | [AppSecEngineer]([https://appsecengineer.com](https://www.appsecengineer.com/individuals/pricing)) | Hands-on Training for AppSec, Cloud Security, AI Security, Kubernetes Security, DevSecOps, Threat Modeling and more| 40% off on all Annual Plans using the code `LEVELUP40` |
